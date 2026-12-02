@@ -1,4 +1,4 @@
-<h2 align="center">PixelMC Projects</h2>
+<h1 align="center">PixelMC Projects</h1>
 
 <p align="center">
   <strong>纯公益 · 完全开源</strong> — 为 Minecraft 联机服打磨的自研模组、玩家面板、游戏内 AI 与运维工具。<br>
@@ -26,7 +26,7 @@
         <img src="./assets/daily-fortunes.png" width="48" alt="DailyFortunes"><br>
         <strong>DailyFortunes</strong>
       </a><br>
-      <sub>每日一签 · 中式抽签与收藏</sub>
+      <sub>每日一签 · 中式抽签收藏</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/PixelMC-Projects/MemorialTitles">
@@ -49,21 +49,21 @@
         <img src="./assets/solcarrot-book-plus.png" width="48" alt="SOL Carrot Book+"><br>
         <strong>SOL Carrot Book+</strong>
       </a><br>
-      <sub>美食书+ · 食物手册客户端增强</sub>
+      <sub>美食书+ · 食物手册增强</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/PixelMC-Projects/pixelmcmanager-forge">
         <img src="./assets/pixelmc-manager.png" width="48" alt="PixelMC Manager"><br>
         <strong>PixelMC Manager</strong>
       </a><br>
-      <sub>纯服务端网页运维与生态后台</sub>
+      <sub>纯服务端网页管理后台</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/PixelMC-Projects/AutoModpack-OSS">
         <img src="./assets/automodpack-oss.png" width="48" alt="AutoModpack OSS"><br>
         <strong>AutoModpack OSS</strong>
       </a><br>
-      <sub>阿里云 OSS 签名整合包同步</sub>
+      <sub>OSS 签名整合包高速同步</sub>
     </td>
   </tr>
 </table>
